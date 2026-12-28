@@ -1,0 +1,70 @@
+/* Phone-first finish for mobile.html — same scene, fewer chrome pixels. */
+
+.mobile-root {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: 100%;
+  overscroll-behavior: none;
+}
+
+.mobile-edition {
+  height: 100vh;
+  height: 100dvh;
+}
+
+.mobile-edition button {
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.mobile-edition .topbar {
+  padding: max(12px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) 0 max(16px, env(safe-area-inset-left));
+}
+
+.mobile-edition #gestureToggle { display: none !important; }
+.mobile-edition .scene-controls { gap: 6px; }
+.mobile-edition .sound-btn {
+  height: 44px;
+  min-height: 44px;
+  padding: 0 15px;
+  font-size: 12px;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+.mobile-edition .sound-btn:active { background: rgba(232, 200, 132, 0.16); }
+.mobile-edition #scene { cursor: default; }
+
+.mobile-edition .hint {
+  bottom: max(12px, env(safe-area-inset-bottom));
+  max-width: calc(100vw - 28px);
+  padding: 8px 14px;
+  font-size: 11px;
+}
+.mobile-edition .hint .hint-pointer,
+.mobile-edition .hint .hint-sep { display: none; }
+
+.mobile-edition .world-hint {
+  bottom: max(16px, env(safe-area-inset-bottom));
+  font-size: 11px;
+  line-height: 1.6;
+}
+.mobile-edition .world-mode #worldExit {
+  top: max(16px, env(safe-area-inset-top));
+  right: max(16px, env(safe-area-inset-right));
+}
+.mobile-edition .world-exit {
+  min-height: 44px;
+  padding: 11px 17px;
+  font-size: 14px;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+.mobile-edition .photo-dismiss.is-visible {
+  right: max(16px, env(safe-area-inset-right));
+  bottom: max(18px, env(safe-area-inset-bottom));
+  width: 46px;
+  height: 46px;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+.mobile-edition .world-mode #gesturePanel { display: none; }
